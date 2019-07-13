@@ -1,0 +1,1 @@
+[ModernKiosk at the Firefox Add-ons page](https://addons.mozilla.org/en-US/firefox/addon/modern-kiosk/)
